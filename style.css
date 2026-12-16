@@ -1,0 +1,605 @@
+
+:root {
+    --brown: #493126;
+    --brown-light: #765640;
+    --mocha: #98765c;
+    --beige: #d9c5ad;
+    --cream: #f5efe6;
+    --white: #fffdf9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--brown);
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: var(--cream);
+    padding: 17px 0;
+}
+
+.navbar-brand {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-weight: 600;
+    color: var(--brown);
+    letter-spacing: 2px;
+}
+
+.navbar-brand span {
+    color: var(--mocha);
+}
+
+.nav-link {
+    color: var(--brown);
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-left: 22px;
+    text-transform: uppercase;
+}
+
+.nav-link:hover {
+    color: var(--mocha);
+}
+
+/* HERO */
+
+.hero {
+    height: 88vh;
+    min-height: 600px;
+    position: relative;
+    background:
+        url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1800')
+        center 45% / cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--white);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(47, 31, 22, 0.55);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+}
+
+.hero-label {
+    font-size: 11px;
+    letter-spacing: 5px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(65px, 10vw, 115px);
+    font-weight: 400;
+    margin: 18px 0;
+}
+
+.hero h1 span {
+    font-style: italic;
+    color: var(--beige);
+}
+
+.hero-line {
+    width: 75px;
+    height: 1px;
+    background: var(--beige);
+    margin: 20px auto;
+}
+
+.hero-date {
+    letter-spacing: 5px;
+    font-size: 13px;
+}
+
+.hero-description {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    font-style: italic;
+    margin: 25px 0;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 14px 28px;
+    border: 1px solid var(--beige);
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: var(--cream);
+    color: var(--brown);
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    font-size: 9px;
+    letter-spacing: 3px;
+    z-index: 2;
+}
+
+/* INTRO */
+
+.intro-section {
+    padding: 110px 20px;
+    background: var(--cream);
+    text-align: center;
+}
+
+.intro-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.section-label {
+    color: var(--mocha);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+.intro-content h2,
+.section-heading h2,
+.rsvp-section h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 55px;
+    font-weight: 500;
+    line-height: 1.1;
+    margin: 25px 0;
+}
+
+.intro-content h2 i,
+.section-heading h2 i,
+.rsvp-section h2 i {
+    color: var(--mocha);
+}
+
+.intro-text {
+    max-width: 550px;
+    margin: 25px auto;
+    font-size: 13px;
+    line-height: 2;
+    color: #796858;
+}
+
+.intro-verse {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    font-style: italic;
+    margin-top: 40px;
+}
+
+.verse-source {
+    font-size: 11px;
+    color: var(--mocha);
+}
+
+/* COUPLE */
+
+.couple-section {
+    padding: 100px 0;
+    background: var(--white);
+}
+
+.section-heading {
+    margin-bottom: 65px;
+}
+
+.couple-row {
+    margin-bottom: 85px;
+}
+
+.couple-row:last-child {
+    margin-bottom: 0;
+}
+
+.bride-image,
+.groom-image {
+    position: relative;
+}
+
+.bride-image img,
+.groom-image img {
+    width: 100%;
+    height: 470px;
+    object-fit: cover;
+}
+
+.bride-image img {
+    padding-right: 45px;
+}
+
+.groom-image img {
+    padding-left: 45px;
+}
+
+.image-number {
+    display: block;
+    margin-top: 15px;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: var(--mocha);
+}
+
+.couple-info {
+    padding: 40px 75px;
+}
+
+.small-heading {
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--mocha);
+}
+
+.couple-info h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 75px;
+    margin: 15px 0;
+}
+
+.decorative-line {
+    width: 65px;
+    height: 1px;
+    background: var(--mocha);
+    margin: 20px 0;
+}
+
+.couple-info p {
+    font-size: 13px;
+    line-height: 2;
+    color: #796858;
+}
+
+.groom-info {
+    text-align: right;
+}
+
+.groom-info .decorative-line {
+    margin-left: auto;
+}
+
+/* EVENT */
+
+.event-section {
+    padding: 105px 0;
+    background: #e9ded0;
+}
+
+.heading-description {
+    font-size: 12px;
+    color: #796858;
+}
+
+.event-card {
+    height: 100%;
+    padding: 45px 25px;
+    text-align: center;
+    background: var(--white);
+    border: 1px solid #d4c1ab;
+}
+
+.event-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 35px;
+    color: var(--beige);
+}
+
+.event-type {
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 15px;
+}
+
+.event-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.event-divider {
+    width: 45px;
+    height: 1px;
+    background: var(--mocha);
+    margin: 20px auto;
+}
+
+.event-card p {
+    font-size: 12px;
+    color: #796858;
+    margin-bottom: 12px;
+}
+
+.dark-card {
+    background: var(--brown);
+    color: var(--cream);
+}
+
+.dark-card .event-number {
+    color: var(--mocha);
+}
+
+.dark-card p {
+    color: #dfd0bf;
+}
+
+.dark-card .event-divider {
+    background: var(--beige);
+}
+
+/* GALLERY */
+
+.gallery-section {
+    padding: 105px 0;
+    background: var(--cream);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    grid-template-rows: 230px 230px;
+    gap: 15px;
+}
+
+.gallery-item {
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.gallery-item img:hover {
+    transform: scale(1.05);
+}
+
+.gallery-tall {
+    grid-row: span 2;
+}
+
+/* RSVP */
+
+.rsvp-section {
+    padding: 100px 20px;
+    text-align: center;
+    background: var(--brown);
+    color: var(--cream);
+}
+
+.rsvp-section .section-label {
+    color: var(--beige);
+}
+
+.rsvp-section h2 i {
+    color: var(--beige);
+}
+
+.rsvp-description {
+    max-width: 450px;
+    margin: 0 auto 30px;
+    font-size: 12px;
+    line-height: 2;
+    color: #dfd0bf;
+}
+
+.rsvp-form {
+    max-width: 420px;
+    margin: auto;
+}
+
+.rsvp-form input,
+.rsvp-form select {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #a78b70;
+    background: transparent;
+    color: white;
+    outline: none;
+    font-size: 12px;
+}
+
+.rsvp-form input::placeholder {
+    color: #dfd0bf;
+}
+
+.rsvp-form select option {
+    color: var(--brown);
+}
+
+.rsvp-form button {
+    padding: 14px 35px;
+    background: var(--beige);
+    color: var(--brown);
+    border: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.rsvp-form button:hover {
+    background: var(--cream);
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 55px 20px;
+    background: #302019;
+    color: var(--cream);
+    text-align: center;
+}
+
+.footer-label {
+    font-size: 9px;
+    letter-spacing: 4px;
+    color: var(--beige);
+}
+
+.footer h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    margin: 12px 0;
+}
+
+.footer h2 span {
+    color: var(--mocha);
+    font-style: italic;
+}
+
+.footer p {
+    font-size: 11px;
+    color: #d1c0ae;
+}
+
+.footer-line {
+    width: 50px;
+    height: 1px;
+    background: var(--mocha);
+    margin: 25px auto;
+}
+
+.footer small {
+    font-size: 9px;
+    color: #bba895;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 12px 0;
+    }
+
+    .navbar-brand {
+        font-size: 25px;
+    }
+
+    .nav-link {
+        font-size: 8px;
+        margin-left: 10px;
+        letter-spacing: 0;
+    }
+
+    .hero {
+        min-height: 650px;
+        height: 85vh;
+    }
+
+    .hero-label {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .intro-section,
+    .couple-section,
+    .event-section,
+    .gallery-section {
+        padding: 75px 20px;
+    }
+
+    .intro-content h2,
+    .section-heading h2,
+    .rsvp-section h2 {
+        font-size: 43px;
+    }
+
+    .section-heading {
+        margin-bottom: 40px;
+    }
+
+    .couple-row {
+        margin-bottom: 55px;
+    }
+
+    .bride-image img,
+    .groom-image img {
+        height: 350px;
+        padding: 0;
+    }
+
+    .couple-info {
+        padding: 30px 15px;
+        text-align: center;
+    }
+
+    .couple-info h3 {
+        font-size: 58px;
+    }
+
+    .couple-info .decorative-line {
+        margin: 15px auto;
+    }
+
+    .groom-info {
+        order: 2;
+    }
+
+    .groom-image {
+        order: 1;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 250px 180px;
+        gap: 10px;
+    }
+
+    .gallery-tall {
+        grid-column: span 2;
+        grid-row: auto;
+    }
+
+    .rsvp-section {
+        padding: 75px 20px;
+    }
+}
+
+@media (max-width: 380px) {
+    .nav-link {
+        margin-left: 7px;
+        font-size: 7px;
+    }
+
+    .navbar-brand {
+        font-size: 22px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+}
